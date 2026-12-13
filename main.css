@@ -1,0 +1,237 @@
+:root {
+  --creme: #F6EEE4;
+  --zand: #F2E8DA;
+  --beige-roze: #D9B8A3;
+  --karamel: #B58B6B;
+  --taupe: #8A6F5C;
+  --tekst: #4A3B32;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', sans-serif;
+  background: var(--creme);
+  color: var(--tekst);
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+}
+
+
+h1, h2, h3 {
+  font-family: 'Quicksand', sans-serif;
+}
+
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--zand);
+}
+
+.Logo_softly {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 2.5rem;
+    margin: 1rem;
+    margin-top: 3rem;
+    color: var(--taupe);
+}
+.navheader {
+  margin-top: 0.5rem;
+  display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.navheader a {
+  color: var(--tekst);
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.navheader a:hover {
+  background: var(--karamel);
+  color: white;
+}
+
+.main {
+   background-color: var(--creme);  
+}
+
+.main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  line-height: 1.7;
+}
+
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-foto {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(138, 111, 92, 0.2);
+}
+
+.main-titel {
+  margin-top: 0;
+  font-size: 2.2rem;
+
+  color: var(--taupe);
+}
+
+.main-intro {
+  color: var(--taupe);
+  font-size: 1.1rem;
+}
+
+.blok-titel {
+  color: var(--taupe);
+  margin-bottom: 0.5rem;
+}
+
+.blok-tekst {
+  margin: 0 0 1.5rem;
+}
+
+
+.verhaal {
+  max-width: 700px;
+  margin: 4rem auto 0;
+}
+
+.blok {
+  margin-bottom: 2rem;
+}
+
+.main-afsluiting {
+  margin-top: 2rem;
+  font-style: italic;
+}
+
+.knop {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  background: var(--karamel);
+  color: white;
+  text-decoration: none;
+  border-radius: 999px;
+  transition: background 0.3s ease;
+}
+
+.knop:hover {
+  background: var(--taupe);
+}
+
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .hero-foto {
+    max-width: 380px;
+    margin: 0 auto;
+  }
+}
+
+.footer {
+  margin-top: 4rem;
+  background: var(--zand);
+  border-top: 1px solid var(--beige-roze);
+  color: var(--tekst);
+}
+
+.footer-inhoud {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 2rem;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 2.5rem;
+}
+
+.footer-logo {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.8rem;
+  color: var(--taupe);
+  margin: 0 0 0.5rem;
+}
+
+.footer-tekst {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.footer-titel {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.1rem;
+  color: var(--taupe);
+  margin: 0 0 0.8rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer a {
+  color: var(--tekst);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: var(--karamel);
+}
+
+.footer-onder {
+  border-top: 1px solid var(--beige-roze);
+  padding: 1.2rem 1.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--taupe);
+}
+
+.footer-onder p {
+  margin: 0.2rem 0;
+}
+
+.footer-onder a {
+  color: var(--taupe);
+}
+
+
+@media (max-width: 768px) {
+  .footer-inhoud {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .footer-links {
+    align-items: center;
+  }
+}
+
+
+
+
