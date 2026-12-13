@@ -8,9 +8,19 @@
   <link rel="stylesheet" href="main.css">
 </head>
 <body>
+
   <header class="header">
     <h1 class="Logo_softly">Softly</h1>
-    <nav class="navheader">
+
+    <button class="menu-knop" id="menu-knop" type="button"
+            aria-label="Menu openen" aria-expanded="false" aria-controls="navmenu">
+      <span class="menu-streep"></span>
+      <span class="menu-streep"></span>
+      <span class="menu-streep"></span>
+    </button>
+
+    <nav class="navheader" id="navmenu">
+      <button class="menu-sluit" id="menu-sluit" type="button" aria-label="Menu sluiten">&times;</button>
       <a href="index.html">Welkom</a>
       <a href="werking.html">Werking</a>
       <a href="workshops.html">Workshops</a>
@@ -20,113 +30,118 @@
     </nav>
   </header>
 
- <main class="main">
-  <section class="hero">
-    <img class="hero-foto" src="images/fotocindy.jpeg" alt="Cindy van Softly">
+  <div class="menu-overlay" id="menu-overlay"></div>
 
-    <div class="hero-tekst">
-      <h2 class="main-titel">Ik ben Cindy,<br> het gezicht achter Softly</h2>
-      <p class="blok-tekst">
-        Intussen ben ik al 5 jaar met heel veel liefde en enthousiasme actief
-        met Softly. Wat begon vanuit mijn passie voor baby's, zachte aanraking
-        en verbinding, is ondertussen uitgegroeid tot iets heel wondermooi.
+  <main class="main">
+    <section class="hero">
+      <img class="hero-foto" src="images/fotocindy.jpeg" alt="Cindy van Softly">
+
+      <div class="hero-tekst">
+        <h2 class="main-titel">Ik ben Cindy,<br> het gezicht achter Softly</h2>
+        <p class="blok-tekst">
+          Intussen ben ik al 5 jaar met heel veel liefde en enthousiasme actief
+          met Softly. Wat begon vanuit mijn passie voor baby's, zachte aanraking
+          en verbinding, is ondertussen uitgegroeid tot iets heel wondermooi.
+        </p>
+        <a class="knop" href="contact.html">Neem contact op</a>
+      </div>
+    </section>
+
+    <section class="verhaal">
+      <div class="blok">
+        <h3 class="blok-titel">Workshops</h3>
+        <p class="blok-tekst">
+          Ik organiseer workshops ouder-babymassage, voornamelijk in een fijne
+          samenwerking met CM. Daarnaast geef ik ook workshops in buurtcentra en
+          organiseer ik op aanvraag workshops in kinderopvangcentra.
+        </p>
+      </div>
+
+      <div class="blok">
+        <h3 class="blok-titel">Thuisbegeleiding</h3>
+        <p class="blok-tekst">
+          Naast deze groepsmomenten bied ik ook thuisbegeleiding aan. Zo kan ik
+          ouders en hun baby in hun eigen vertrouwde omgeving persoonlijk
+          begeleiden, afgestemd op hun behoeften.
+        </p>
+      </div>
+
+      <div class="blok">
+        <h3 class="blok-titel">Blijven groeien</h3>
+        <p class="blok-tekst">
+          Ook na 5 jaar blijf ik me verdiepen in babymassage en
+          massagetechnieken. Want blijven leren, ontdekken en groeien vind ik
+          belangrijk. Ik wil mijn kennis en ervaring met veel warmte en aandacht
+          blijven doorgeven.
+        </p>
+      </div>
+
+      <div class="blok">
+        <h3 class="blok-titel">Wat voor mij telt</h3>
+        <p class="blok-tekst">
+          Voor mij draait het om verbinden, vertrouwen en genieten van de kleine,
+          kostbare momenten samen. Een zachte aanraking, een liefdevolle blik,
+          een glimlach... daar zit zoveel moois in. ❤️
+        </p>
+      </div>
+
+      <div class="blok">
+        <h3 class="blok-titel">🪶 Voel je welkom!</h3>
+        <p class="blok-tekst">
+          Heb je interesse in een workshop of thuisbegeleiding? Je mag me gerust
+          vrijblijvend contacteren.
+        </p>
+      </div>
+
+      <p class="main-afsluiting">
+        Met zachtheid,<br>
+        <strong>Cindy</strong> 🤍
       </p>
-      <a class="knop" href="contact.html">Neem contact op</a>
-    </div>
-  </section>
 
-  <section class="verhaal">
-    <div class="blok">
-      <h3 class="blok-titel">Workshops</h3>
-      <p class="blok-tekst">
-        Ik organiseer workshops ouder-babymassage, voornamelijk in een fijne
-        samenwerking met CM. Daarnaast geef ik ook workshops in buurtcentra en
-        organiseer ik op aanvraag workshops in kinderopvangcentra.
+      <p class="main-actie">
+
       </p>
-    </div>
-
-    <div class="blok">
-      <h3 class="blok-titel">Thuisbegeleiding</h3>
-      <p class="blok-tekst">
-        Naast deze groepsmomenten bied ik ook thuisbegeleiding aan. Zo kan ik
-        ouders en hun baby in hun eigen vertrouwde omgeving persoonlijk
-        begeleiden, afgestemd op hun behoeften.
-      </p>
-    </div>
-
-    <div class="blok">
-      <h3 class="blok-titel">Blijven groeien</h3>
-      <p class="blok-tekst">
-        Ook na 5 jaar blijf ik me verdiepen in babymassage en
-        massagetechnieken. Want blijven leren, ontdekken en groeien vind ik
-        belangrijk. Ik wil mijn kennis en ervaring met veel warmte en aandacht
-        blijven doorgeven.
-      </p>
-    </div>
-
-    <div class="blok">
-      <h3 class="blok-titel">Wat voor mij telt</h3>
-      <p class="blok-tekst">
-        Voor mij draait het om verbinden, vertrouwen en genieten van de kleine,
-        kostbare momenten samen. Een zachte aanraking, een liefdevolle blik,
-        een glimlach... daar zit zoveel moois in. ❤️
-      </p>
-    </div>
-
-    <div class="blok">
-      <h3 class="blok-titel">🪶 Voel je welkom!</h3>
-      <p class="blok-tekst">
-        Heb je interesse in een workshop of thuisbegeleiding? Je mag me gerust
-        vrijblijvend contacteren.
-      </p>
-    </div>
-
-    <p class="main-afsluiting">
-      Met zachtheid,<br>
-      <strong>Cindy</strong> 🤍
-    </p>
-
-    <p class="main-actie">
-    </p>
-  </section>
-</main>
+    </section>
+  </main>
 
   <footer class="footer">
-  <div class="footer-inhoud">
+    <div class="footer-inhoud">
 
-    <div class="footer-kolom">
-      <h2 class="footer-logo">Softly</h2>
-      <p class="footer-tekst">
-        Ouder-babymassage met zachtheid, vertrouwen en verbinding.
-      </p>
-    </div>
-
-    <div class="footer-kolom">
-      <h3 class="footer-titel">Ontdek</h3>
-      <nav class="footer-links">
-        <a href="werking.html">Werking</a>
-        <a href="workshops.html">Workshops</a>
-        <a href="thuisbegeleiding.html">Thuisbegeleiding</a>
-        <a href="cadeaubon.html">Cadeaubon</a>
-      </nav>
-    </div>
-
-    <div class="footer-kolom">
-      <h3 class="footer-titel">Contact</h3>
-      <div class="footer-links">
-        <a href="mailto:Cindy.blancke@hotmail.com">Cindy.blancke@hotmail.com</a>
-        <a href="tel:+32400000000">+32 474 60 44 36</a>
-        <a href="https://www.instagram.com/softly.cindy/">Instagram</a>
-        <a href="https://www.facebook.com/people/Softly/100070616184696/#">Facebook</a>
+      <div class="footer-kolom">
+        <h2 class="footer-logo">Softly</h2>
+        <p class="footer-tekst">
+          Ouder-babymassage met zachtheid, vertrouwen en verbinding.
+        </p>
       </div>
+
+      <div class="footer-kolom">
+        <h3 class="footer-titel">Ontdek</h3>
+        <nav class="footer-links">
+          <a href="werking.html">Werking</a>
+          <a href="workshops.html">Workshops</a>
+          <a href="thuisbegeleiding.html">Thuisbegeleiding</a>
+          <a href="cadeaubon.html">Cadeaubon</a>
+        </nav>
+      </div>
+
+      <div class="footer-kolom">
+        <h3 class="footer-titel">Contact</h3>
+        <div class="footer-links">
+          <a href="mailto:Cindy.blancke@hotmail.com">Cindy.blancke@hotmail.com</a>
+          <a href="tel:+32474604436">+32 474 60 44 36</a>
+          <a href="https://www.instagram.com/softly.cindy/">Instagram</a>
+          <a href="https://www.facebook.com/people/Softly/100070616184696/">Facebook</a>
+        </div>
+      </div>
+
     </div>
 
-  </div>
+    <div class="footer-onder">
+      <p>&copy; 2026 Softly. Met zachtheid gemaakt 🤍</p>
+      <p><a href="privacy.html">Privacybeleid</a></p>
+    </div>
+  </footer>
 
-  <div class="footer-onder">
-    <p>&copy; 2026 Softly. Met zachtheid gemaakt 🤍</p>
-    <p><a href="privacy.html">Privacybeleid</a></p>
-  </div>
-</footer>
+  <script src="menu.js"></script>
 </body>
 </html>
