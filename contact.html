@@ -1,0 +1,140 @@
+
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Neem contact op met Softly voor workshops ouder-babymassage, thuisbegeleiding of een samenwerking.">
+  <title>Softly | Contact</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1 class="Logo_softly">Softly</h1>
+
+    <button class="menu-knop" id="menu-knop" type="button"
+            aria-label="Menu openen" aria-expanded="false" aria-controls="navmenu">
+      <span class="menu-streep"></span>
+      <span class="menu-streep"></span>
+      <span class="menu-streep"></span>
+    </button>
+
+    <nav class="navheader" id="navmenu">
+      <button class="menu-sluit" id="menu-sluit" type="button" aria-label="Menu sluiten">&times;</button>
+      <a href="index.html">Welkom</a>
+      <a href="werking.html">Werking</a>
+      <a href="workshops.html">Workshops</a>
+      <a href="thuisbegeleiding.html">Thuisbegeleiding</a>
+      <a href="contact.html">Contact</a>
+      <a href="cadeaubon.html">Cadeaubon</a>
+    </nav>
+  </header>
+
+  <div class="menu-overlay" id="menu-overlay"></div>
+
+  <main class="main">
+    <section class="pagina-kop">
+      <h2 class="main-titel">Contact</h2>
+      <p class="main-intro">
+        Heb je interesse in een workshop of thuisbegeleiding? Neem gerust
+        vrijblijvend contact op. Ik antwoord je zo snel mogelijk.
+      </p>
+    </section>
+
+    <section class="contact-grid">
+
+      <div class="contact-info">
+        <h3 class="blok-titel">Zo bereik je mij</h3>
+
+        <div class="contact-kaart">
+          <span class="contact-label">E-mail</span>
+          <a href="mailto:Cindy.blancke@hotmail.com">Cindy.blancke@hotmail.com</a>
+        </div>
+
+        <div class="contact-kaart">
+          <span class="contact-label">Telefoon</span>
+          <a href="tel:+32474604436">+32 474 60 44 36</a>
+        </div>
+
+        <div class="contact-kaart">
+          <span class="contact-label">Sociale media</span>
+          <a href="https://www.instagram.com/softly.cindy/">Instagram</a><br>
+          <a href="https://www.facebook.com/people/Softly/100070616184696/">Facebook</a>
+        </div>
+      </div>
+
+      <form class="contact-formulier"
+      action="https://formspree.io/f/maejobyr"
+      method="POST">
+        <h3 class="blok-titel">Stuur een bericht</h3>
+
+        <label for="naam">Naam</label>
+        <input type="text" id="naam" name="naam" required autocomplete="name">
+
+        <label for="email">E-mailadres</label>
+        <input type="email" id="email" name="email" required autocomplete="email">
+
+        <label for="onderwerp">Waarover gaat je bericht?</label>
+        <select id="onderwerp" name="onderwerp">
+          <option>Workshop ouder-babymassage</option>
+          <option>Thuisbegeleiding</option>
+          <option>Samenwerking als organisatie</option>
+          <option>Cadeaubon</option>
+          <option>Iets anders</option>
+        </select>
+
+        <label for="bericht">Bericht</label>
+        <textarea id="bericht" name="bericht" rows="5" required></textarea>
+
+        <label class="contact-check">
+          <input type="checkbox" name="privacy" required>
+          <span>Ik ga akkoord met het <a href="privacy.html">privacybeleid</a>.</span>
+        </label>
+
+        <button class="knop contact-knop" type="submit">Verstuur bericht</button>
+      </form>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inhoud">
+
+      <div class="footer-kolom">
+        <h2 class="footer-logo">Softly</h2>
+        <p class="footer-tekst">
+          Ouder-babymassage met zachtheid, vertrouwen en verbinding.
+        </p>
+      </div>
+
+      <div class="footer-kolom">
+        <h3 class="footer-titel">Ontdek</h3>
+        <nav class="footer-links">
+          <a href="werking.html">Werking</a>
+          <a href="workshops.html">Workshops</a>
+          <a href="thuisbegeleiding.html">Thuisbegeleiding</a>
+          <a href="cadeaubon.html">Cadeaubon</a>
+        </nav>
+      </div>
+
+      <div class="footer-kolom">
+        <h3 class="footer-titel">Contact</h3>
+        <div class="footer-links">
+          <a href="mailto:Cindy.blancke@hotmail.com">Cindy.blancke@hotmail.com</a>
+          <a href="tel:+32474604436">+32 474 60 44 36</a>
+          <a href="https://www.instagram.com/softly.cindy/">Instagram</a>
+          <a href="https://www.facebook.com/people/Softly/100070616184696/">Facebook</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-onder">
+      <p>&copy; 2026 Softly. Met zachtheid gemaakt 🤍</p>
+      <p><a href="privacy.html">Privacybeleid</a></p>
+    </div>
+  </footer>
+
+  <script src="menu.js"></script>
+</body>
+</html>

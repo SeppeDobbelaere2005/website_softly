@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Geef een koestermoment cadeau: een waardebon van Softly voor babymassage, een liefdevol kraamcadeau.">
+  <title>Softly | Cadeaubon</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1 class="Logo_softly">Softly</h1>
+
+    <button class="menu-knop" id="menu-knop" type="button"
+            aria-label="Menu openen" aria-expanded="false" aria-controls="navmenu">
+      <span class="menu-streep"></span>
+      <span class="menu-streep"></span>
+      <span class="menu-streep"></span>
+    </button>
+
+    <nav class="navheader" id="navmenu">
+      <button class="menu-sluit" id="menu-sluit" type="button" aria-label="Menu sluiten">&times;</button>
+      <a href="index.html">Welkom</a>
+      <a href="werking.html">Werking</a>
+      <a href="workshops.html">Workshops</a>
+      <a href="thuisbegeleiding.html">Thuisbegeleiding</a>
+      <a href="contact.html">Contact</a>
+      <a href="cadeaubon.html">Cadeaubon</a>
+    </nav>
+  </header>
+
+  <div class="menu-overlay" id="menu-overlay"></div>
+
+  <main class="main">
+    <section class="pagina-kop">
+      <h2 class="main-titel">Cadeaubon</h2>
+      <p class="main-intro">
+        Geef mama en baby een moment van rust, zachtheid en verbinding.
+      </p>
+    </section>
+
+    <section class="cadeaubon-hero">
+      <div class="cadeaubon-foto-kader">
+        <img class="cadeaubon-foto" src="images/kadobon.jpeg"
+             alt="Softly waardebon: een koestermoment voor mama en baby">
+      </div>
+
+      <div class="cadeaubon-tekst">
+        <h3 class="blok-titel">Een koestermoment waardebon</h3>
+        <p class="blok-tekst">
+          Op zoek naar een liefdevol kraamcadeau? Met deze waardebon schenk je
+          jonge ouders een zacht moment van aanraking en verbinding met hun
+          baby, bij hen thuis.
+        </p>
+
+        <p class="cadeaubon-prijs">&euro; 50</p>
+
+        <a class="knop" href="#bestel">Bestel een cadeaubon</a>
+      </div>
+    </section>
+
+    <section class="cadeaubon-stappen">
+      <h3 class="blok-titel">Zo werkt het</h3>
+      <ol class="cadeaubon-lijst">
+        <li>Vul hieronder het formulier in.</li>
+        <li>Ik neemt contact met je op en bezorgt je de betaalinstructies.</li>
+        <li>Na betaling ontvang je de waardebon, klaar om cadeau te geven.</li>
+      </ol>
+    </section>
+
+    <section class="cadeaubon-bestel" id="bestel">
+      <form class="contact-formulier"
+            action="https://formspree.io/f/maejobyr"
+            method="POST">
+        <h3 class="blok-titel">Bestel je cadeaubon</h3>
+
+        <input type="hidden" name="_subject" value="Nieuwe aanvraag cadeaubon">
+
+        <label for="naam">Jouw naam</label>
+        <input type="text" id="naam" name="naam" required autocomplete="name">
+
+        <label for="email">E-mailadres</label>
+        <input type="email" id="email" name="email" required autocomplete="email">
+
+        <label for="telefoon">Telefoonnummer (optioneel)</label>
+        <input type="tel" id="telefoon" name="telefoon" autocomplete="tel">
+
+        <label for="aantal">Aantal cadeaubonnen (&euro; 50 per stuk)</label>
+        <input type="number" id="aantal" name="aantal" min="1" max="10" value="1" required>
+
+        <label for="ontvanger">Voor wie is de cadeaubon? (optioneel)</label>
+        <input type="text" id="ontvanger" name="ontvanger">
+
+        <label for="levering">Hoe wil je de bon ontvangen?</label>
+        <select id="levering" name="levering">
+          <option>Digitaal per e-mail</option>
+          <option>Per post</option>
+          <option>Ophalen</option>
+        </select>
+
+        <label for="bericht">Persoonlijke boodschap of opmerking</label>
+        <textarea id="bericht" name="bericht" rows="4"></textarea>
+
+        <label class="contact-check">
+          <input type="checkbox" name="privacy" required>
+          <span>Ik ga akkoord met het <a href="privacy.html">privacybeleid</a>.</span>
+        </label>
+
+        <button class="knop contact-knop" type="submit">Verstuur aanvraag</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inhoud">
+
+      <div class="footer-kolom">
+        <h2 class="footer-logo">Softly</h2>
+        <p class="footer-tekst">
+          Ouder-babymassage met zachtheid, vertrouwen en verbinding.
+        </p>
+      </div>
+
+      <div class="footer-kolom">
+        <h3 class="footer-titel">Ontdek</h3>
+        <nav class="footer-links">
+          <a href="werking.html">Werking</a>
+          <a href="workshops.html">Workshops</a>
+          <a href="thuisbegeleiding.html">Thuisbegeleiding</a>
+          <a href="cadeaubon.html">Cadeaubon</a>
+        </nav>
+      </div>
+
+      <div class="footer-kolom">
+        <h3 class="footer-titel">Contact</h3>
+        <div class="footer-links">
+          <a href="mailto:Cindy.blancke@hotmail.com">Cindy.blancke@hotmail.com</a>
+          <a href="tel:+32474604436">+32 474 60 44 36</a>
+          <a href="https://www.instagram.com/softly.cindy/">Instagram</a>
+          <a href="https://www.facebook.com/people/Softly/100070616184696/">Facebook</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-onder">
+      <p>&copy; 2026 Softly. Met zachtheid gemaakt 🤍</p>
+      <p><a href="privacy.html">Privacybeleid</a></p>
+    </div>
+  </footer>
+
+  <script src="menu.js"></script>
+</body>
+</html>
