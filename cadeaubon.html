@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Geef een koestermoment cadeau: een waardebon van Softly voor babymassage, een liefdevol kraamcadeau.">
+  <meta name="description" content="Geef een koestermoment cadeau: een waardebon van Softly voor babymassage aan huis, een liefdevol kraamcadeau.">
   <title>Softly | Cadeaubon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="main.css">
 </head>
 <body>
@@ -54,7 +57,11 @@
           baby, bij hen thuis.
         </p>
 
-        <p class="cadeaubon-prijs">&euro; 50</p>
+        <p class="cadeaubon-prijs">&euro; 45</p>
+        <p class="cadeaubon-prijs-uitleg">
+          <strong>In Gent:</strong> &euro; 45<br>
+          <strong>Buiten de regio Gent:</strong> &euro; 45 + vervoerskosten
+        </p>
 
         <a class="knop" href="#bestel">Bestel een cadeaubon</a>
       </div>
@@ -63,8 +70,8 @@
     <section class="cadeaubon-stappen">
       <h3 class="blok-titel">Zo werkt het</h3>
       <ol class="cadeaubon-lijst">
-        <li>Vul hieronder het formulier in.</li>
-        <li>Ik neemt contact met je op en bezorgt je de betaalinstructies.</li>
+        <li>Vul hieronder het formulier in, met de gemeente waar de begeleiding zal plaatsvinden.</li>
+        <li>Ik neem contact met je op, bezorg je het totaalbedrag (inclusief eventuele vervoerskosten) en de betaalinstructies.</li>
         <li>Na betaling ontvang je de waardebon, klaar om cadeau te geven.</li>
       </ol>
     </section>
@@ -86,8 +93,20 @@
         <label for="telefoon">Telefoonnummer (optioneel)</label>
         <input type="tel" id="telefoon" name="telefoon" autocomplete="tel">
 
-        <label for="aantal">Aantal cadeaubonnen (&euro; 50 per stuk)</label>
+        <label for="aantal">Aantal cadeaubonnen (&euro; 45 per stuk)</label>
         <input type="number" id="aantal" name="aantal" min="1" max="10" value="1" required>
+
+        <label for="regio">Waar vindt de begeleiding plaats?</label>
+        <select id="regio" name="regio" required>
+          <option value="Gent">In Gent (&euro; 45)</option>
+          <option value="Buiten Gent">Buiten de regio Gent (&euro; 45 + vervoerskosten)</option>
+        </select>
+
+        <label for="gemeente">Gemeente van de ontvanger</label>
+        <input type="text" id="gemeente" name="gemeente" required autocomplete="address-level2">
+        <p class="formulier-hint">
+          Zo kan ik de eventuele vervoerskosten voor je berekenen.
+        </p>
 
         <label for="ontvanger">Voor wie is de cadeaubon? (optioneel)</label>
         <input type="text" id="ontvanger" name="ontvanger">
