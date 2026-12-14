@@ -823,18 +823,6 @@ html {
 }
 
 /* ---------- CM-vermelding ---------- */
-.cm-melding {
-  max-width: 750px;
-  margin: 2rem auto 0;
-  padding: 0.8rem 1.2rem;
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-  background: var(--zand);
-  border: 1px solid var(--beige-roze);
-  border-radius: 16px;
-  font-size: 0.95rem;
-}
 
 .cm-badge {
   flex-shrink: 0;
@@ -1053,9 +1041,23 @@ html {
   }
 }
 
-.cm-melding a {
-  color: var(--karamel);
-  font-weight: 600;
+.cm-melding {
+  max-width: 750px;
+  margin: 2rem auto 0;
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+  background: var(--zand);
+  border: 1px solid var(--beige-roze);
+  border-radius: 16px;
+  font-size: 0.95rem;
+}
+
+.cm-melding p {
+  margin: 0;
 }
 
 
