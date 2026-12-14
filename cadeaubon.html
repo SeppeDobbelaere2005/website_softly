@@ -38,9 +38,6 @@
   <main class="main">
     <section class="pagina-kop">
       <h2 class="main-titel">Cadeaubon</h2>
-      <p class="main-intro">
-        Geef mama en baby een moment van rust, zachtheid en verbinding.
-      </p>
     </section>
 
     <section class="cadeaubon-hero">
@@ -60,7 +57,7 @@
         <p class="cadeaubon-prijs">&euro; 45</p>
         <p class="cadeaubon-prijs-uitleg">
           <strong>In Gent:</strong> &euro; 45<br>
-          <strong>Buiten de regio Gent:</strong> &euro; 45 + vervoerskosten
+          <strong>Buiten regio Gent:</strong> &euro; 45 + kilometervergoeding
         </p>
 
         <a class="knop" href="#bestel">Bestel een cadeaubon</a>
@@ -98,14 +95,14 @@
 
         <label for="regio">Waar vindt de begeleiding plaats?</label>
         <select id="regio" name="regio" required>
-          <option value="Gent">In Gent (&euro; 45)</option>
-          <option value="Buiten Gent">Buiten de regio Gent (&euro; 45 + vervoerskosten)</option>
+          <option value="Gent">Gent (&euro; 45)</option>
+          <option value="Buiten Gent">Buiten regio Gent (&euro; 45 + kilometervergoeding)</option>
         </select>
 
         <label for="gemeente">Gemeente van de ontvanger</label>
         <input type="text" id="gemeente" name="gemeente" required autocomplete="address-level2">
         <p class="formulier-hint">
-          Zo kan ik de eventuele vervoerskosten voor je berekenen.
+          Zo kan ik de eventuele kilometervergoeding voor je berekenen.
         </p>
 
         <label for="ontvanger">Voor wie is de cadeaubon? (optioneel)</label>
@@ -113,7 +110,6 @@
 
         <label for="levering">Hoe wil je de bon ontvangen?</label>
         <select id="levering" name="levering">
-          <option>Digitaal per e-mail</option>
           <option>Per post</option>
           <option>Ophalen</option>
         </select>

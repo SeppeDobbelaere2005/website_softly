@@ -1,3 +1,6 @@
+const INSCHRIJVEN_LINK =
+  "https://www.cm.be/nl/toepassingen/cm-gezondheidsacademie#/?keywords=Babymassage";
+
 const lijst = document.getElementById("agenda-lijst");
 const leeg = document.getElementById("agenda-leeg");
 
@@ -41,8 +44,10 @@ if (komend.length > 0) {
 
     const knop = document.createElement("a");
     knop.className = "knop";
-    knop.href = w.link || "contact.html";
-    knop.textContent = "Meer info";
+    knop.href = w.link || INSCHRIJVEN_LINK;
+    knop.target = "_blank";
+    knop.rel = "noopener";
+    knop.textContent = "Inschrijven via CM";
 
     li.appendChild(datum);
     li.appendChild(info);

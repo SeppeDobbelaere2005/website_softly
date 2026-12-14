@@ -1053,6 +1053,11 @@ html {
   }
 }
 
+.cm-melding a {
+  color: var(--karamel);
+  font-weight: 600;
+}
+
 
 
 
